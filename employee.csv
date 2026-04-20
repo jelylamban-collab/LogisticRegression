@@ -1,0 +1,1001 @@
+Age,JobRole,MonthlyIncome,WorkLifeBalance,JobSatisfaction,JobInvolvement,EnvironmentSatisfaction,OverTime,DistanceFromHome,YearsAtCompany,YearsSinceLastPromotion,Attrition
+60,Customer Service Rep,51041,1,4,1,2,No,10,30,0,No
+50,Developer,103920,3,3,4,1,Yes,24,28,13,No
+36,HR Specialist,80681,1,4,1,4,No,8,8,0,No
+64,IT Support,96571,1,2,4,2,Yes,21,14,9,Yes
+29,IT Support,142556,1,1,4,4,No,24,29,11,No
+42,Operations Associate,41160,2,4,2,2,No,6,25,15,No
+60,Manager,32633,1,1,3,2,No,21,9,13,Yes
+40,Operations Associate,32014,1,3,1,4,No,25,28,13,No
+44,Manager,95532,1,2,2,2,Yes,7,15,10,Yes
+32,Manager,64104,3,1,1,4,Yes,24,35,15,Yes
+32,Customer Service Rep,92231,1,2,4,1,No,1,19,7,Yes
+45,Operations Associate,83388,3,1,1,4,No,27,36,6,No
+57,Sales Executive,31014,1,3,3,1,Yes,18,21,11,No
+61,Team Leader,107578,1,3,4,2,Yes,24,6,9,No
+45,Team Leader,55390,2,2,4,4,Yes,28,22,12,Yes
+24,Operations Associate,38711,3,3,2,2,Yes,25,40,0,No
+43,Operations Associate,106658,1,4,3,4,No,20,39,15,No
+23,Developer,72993,3,1,4,1,No,12,28,10,No
+45,Customer Service Rep,22421,3,3,3,1,Yes,16,15,13,No
+51,Operations Associate,32727,4,4,1,4,Yes,10,37,12,No
+59,Developer,127418,2,2,3,1,Yes,27,27,1,Yes
+23,Manager,19358,2,4,4,2,Yes,10,37,3,No
+42,IT Support,80108,2,2,2,2,Yes,14,30,15,Yes
+54,IT Support,109018,4,2,4,3,Yes,25,13,0,Yes
+33,Manager,139457,4,1,3,1,No,20,32,15,No
+43,Accountant,46910,2,1,3,2,No,10,8,2,No
+46,Developer,141888,4,4,4,4,No,10,26,7,No
+48,Developer,70754,4,1,3,1,Yes,26,23,7,Yes
+63,Manager,124847,4,1,1,2,Yes,25,12,7,Yes
+49,Sales Executive,53467,2,1,4,1,Yes,11,25,5,Yes
+37,Analyst,48893,2,4,2,4,No,23,28,5,No
+36,HR Specialist,91329,2,3,4,2,Yes,2,27,4,No
+24,Manager,46007,4,1,1,3,Yes,25,27,12,Yes
+58,Operations Associate,69253,2,1,1,3,No,20,7,8,No
+28,Operations Associate,27323,4,4,1,1,Yes,8,22,3,No
+42,Customer Service Rep,126335,1,3,1,4,No,23,28,9,No
+30,Manager,127356,4,1,1,2,No,29,4,14,No
+60,Customer Service Rep,125944,3,2,2,4,Yes,7,6,11,Yes
+39,Manager,31456,2,4,3,2,No,8,35,11,No
+25,Developer,46367,2,1,1,1,Yes,1,40,11,Yes
+46,HR Specialist,69624,3,1,1,2,No,21,26,6,No
+35,Developer,83008,4,2,4,4,Yes,2,1,0,Yes
+30,Analyst,140926,1,2,2,4,No,18,24,14,Yes
+47,IT Support,130395,3,4,2,1,Yes,15,8,8,No
+23,Team Leader,131492,3,4,3,4,No,1,26,6,No
+41,Manager,87240,4,2,2,2,No,5,0,9,Yes
+49,Analyst,79315,2,4,4,1,No,2,22,15,No
+28,IT Support,25756,4,2,4,2,Yes,20,9,11,Yes
+29,Accountant,51378,3,1,3,4,Yes,3,24,15,Yes
+56,HR Specialist,140703,3,2,4,1,No,19,2,8,No
+35,Customer Service Rep,71549,2,2,1,2,Yes,18,5,6,Yes
+38,Customer Service Rep,88794,2,3,1,4,No,29,5,1,No
+57,Developer,60113,2,2,4,4,Yes,22,1,14,Yes
+61,Operations Associate,89069,4,2,3,3,No,18,17,15,No
+25,IT Support,140541,2,3,2,4,Yes,14,22,5,No
+23,Accountant,24686,3,4,3,2,No,24,1,9,No
+27,Analyst,68363,3,3,2,1,No,8,11,11,No
+63,HR Specialist,112543,1,1,4,3,No,29,21,10,No
+25,IT Support,146733,4,3,4,4,No,12,36,3,No
+50,Accountant,110673,1,1,1,4,Yes,21,19,2,Yes
+39,Team Leader,57828,3,4,2,4,No,10,38,1,No
+47,Manager,63604,1,3,3,2,Yes,23,23,5,No
+55,Customer Service Rep,25526,3,3,4,3,Yes,20,19,7,No
+31,Analyst,83910,1,4,3,2,No,17,0,5,No
+57,Customer Service Rep,40592,2,1,1,3,Yes,11,0,8,Yes
+35,Analyst,43982,1,3,2,1,Yes,2,16,13,No
+52,Developer,15207,2,1,2,2,Yes,26,0,4,Yes
+36,Operations Associate,103733,2,3,4,2,No,26,29,1,No
+29,Analyst,139982,4,2,2,1,Yes,4,40,15,Yes
+35,Customer Service Rep,83619,2,3,4,3,Yes,1,2,7,Yes
+44,Developer,61479,2,4,1,4,No,15,10,8,No
+61,Analyst,96437,1,4,2,1,No,13,23,15,No
+42,Team Leader,113540,3,1,4,4,Yes,8,21,13,Yes
+37,Operations Associate,87982,4,3,3,4,No,25,25,9,No
+39,Analyst,117747,2,1,4,1,Yes,4,12,3,Yes
+45,Developer,63231,4,1,2,3,Yes,10,0,5,Yes
+47,IT Support,44301,1,2,1,4,Yes,19,23,14,Yes
+46,Sales Executive,33752,2,2,2,1,No,18,9,10,Yes
+62,Accountant,113452,1,4,2,2,Yes,5,34,9,No
+50,Sales Executive,136237,4,1,4,2,No,19,23,7,No
+36,Sales Executive,71273,1,4,3,2,No,26,27,8,No
+22,HR Specialist,106878,4,3,2,1,Yes,23,35,11,No
+46,Team Leader,19895,1,1,3,2,No,27,15,4,Yes
+28,IT Support,134968,4,1,4,4,No,22,39,11,No
+30,Manager,130700,3,3,3,2,No,16,15,5,No
+45,Analyst,91559,1,3,4,2,No,1,16,10,No
+22,Accountant,25699,1,4,1,4,No,12,14,3,No
+29,Operations Associate,24715,3,4,3,2,Yes,24,15,4,No
+45,IT Support,34169,3,3,3,4,No,2,14,6,No
+32,Customer Service Rep,133413,1,4,1,2,Yes,21,33,8,No
+38,Manager,134264,3,3,3,4,Yes,25,10,9,No
+29,HR Specialist,20782,2,1,1,2,Yes,8,0,10,Yes
+56,HR Specialist,139481,4,1,2,4,Yes,18,14,12,Yes
+56,IT Support,50585,4,2,4,1,Yes,25,25,15,Yes
+54,Developer,45682,4,1,1,4,Yes,16,3,5,Yes
+26,Sales Executive,144992,2,3,3,2,No,5,4,13,No
+63,Customer Service Rep,99416,3,4,1,2,No,26,34,5,No
+60,HR Specialist,142810,3,2,3,3,No,22,12,15,No
+62,Accountant,53067,1,4,2,4,Yes,13,9,7,No
+49,HR Specialist,33073,3,3,1,1,No,19,10,10,Yes
+28,Operations Associate,51035,1,1,2,4,No,29,17,3,No
+30,Analyst,105373,2,2,4,4,No,3,33,2,Yes
+29,HR Specialist,98362,4,3,3,1,Yes,26,38,13,No
+33,Operations Associate,105517,4,2,3,4,No,8,40,6,No
+55,IT Support,80450,4,2,2,1,Yes,27,22,4,Yes
+54,IT Support,25382,3,1,4,1,No,26,6,1,Yes
+44,Manager,76929,1,3,1,4,Yes,26,38,1,Yes
+45,HR Specialist,113864,1,4,1,4,Yes,12,2,10,No
+58,Accountant,40169,2,2,3,2,Yes,2,11,5,Yes
+56,HR Specialist,102468,3,2,2,2,No,11,6,7,No
+61,Accountant,49594,2,4,2,3,No,12,25,0,No
+43,Team Leader,60033,1,3,1,3,Yes,28,32,14,Yes
+48,Manager,78133,1,2,4,4,No,18,36,10,Yes
+56,Team Leader,88861,4,2,4,1,Yes,13,14,5,Yes
+22,HR Specialist,46750,3,2,1,3,Yes,5,1,11,Yes
+56,Manager,55461,1,3,1,4,No,22,40,1,No
+58,Team Leader,93222,4,3,2,3,No,12,6,1,No
+35,Sales Executive,127020,3,4,4,1,No,2,31,6,No
+24,HR Specialist,39226,2,3,1,4,Yes,5,3,9,No
+22,Team Leader,21721,3,3,1,1,Yes,7,19,0,No
+26,Sales Executive,35609,3,1,3,4,No,26,35,5,Yes
+47,Sales Executive,145513,1,4,1,3,Yes,26,31,13,No
+35,IT Support,119211,1,2,1,2,No,24,27,6,Yes
+60,HR Specialist,139865,3,3,4,3,Yes,12,12,13,No
+48,Sales Executive,89520,1,2,2,3,No,16,0,7,Yes
+30,IT Support,79309,1,2,4,2,No,23,34,6,Yes
+36,Team Leader,44984,1,1,2,2,Yes,8,29,5,Yes
+36,Operations Associate,133947,4,3,3,4,No,28,35,8,No
+47,HR Specialist,20901,4,4,1,4,No,9,24,12,No
+63,Manager,46055,3,3,3,1,Yes,15,15,2,No
+34,Accountant,129099,1,2,2,1,No,5,18,10,Yes
+53,Accountant,26138,4,4,4,3,Yes,13,0,5,No
+60,Team Leader,38429,3,3,4,2,No,5,4,3,No
+53,Developer,65200,1,2,3,1,Yes,11,21,1,Yes
+25,Developer,116268,2,2,2,3,No,10,23,0,Yes
+51,Team Leader,32347,1,1,3,2,No,20,36,11,Yes
+58,Sales Executive,46822,1,1,3,4,No,13,35,15,No
+44,HR Specialist,55108,4,1,1,3,No,9,35,11,No
+60,Accountant,143955,3,2,3,4,Yes,21,3,13,Yes
+36,Accountant,22967,3,3,1,1,Yes,14,35,0,No
+64,Sales Executive,125719,4,1,1,1,Yes,18,17,10,Yes
+50,Accountant,26871,1,3,4,2,Yes,15,15,9,No
+57,Manager,43179,2,1,1,3,Yes,10,40,2,Yes
+34,HR Specialist,70099,1,4,1,4,Yes,24,17,3,No
+53,Analyst,50262,1,4,4,2,Yes,7,21,15,No
+28,Accountant,93213,2,1,3,1,No,8,1,1,No
+43,Team Leader,132407,4,2,2,1,No,28,20,12,No
+49,Manager,101269,3,1,2,3,No,3,35,11,No
+23,Accountant,75545,4,1,2,4,No,15,38,10,No
+63,Manager,54922,4,2,3,3,Yes,16,38,10,Yes
+27,IT Support,57913,1,4,1,4,Yes,4,28,13,No
+49,Analyst,112033,3,3,2,4,Yes,21,25,10,No
+49,Customer Service Rep,119792,3,1,3,3,No,6,20,0,No
+41,Team Leader,134863,4,2,1,2,Yes,1,16,3,Yes
+51,Team Leader,59936,2,1,4,3,No,4,15,14,No
+32,HR Specialist,43141,4,2,2,3,Yes,11,30,6,Yes
+49,Manager,112359,2,3,1,1,Yes,12,8,15,No
+46,Sales Executive,138279,3,3,2,1,Yes,26,30,9,No
+60,Team Leader,56568,4,4,2,3,Yes,29,13,10,No
+54,Manager,112539,1,2,2,3,No,5,36,5,Yes
+22,Manager,61851,4,2,1,1,No,23,1,5,Yes
+48,Operations Associate,69823,3,4,3,4,Yes,29,13,10,No
+34,Operations Associate,38312,1,4,1,3,No,21,32,8,No
+62,Customer Service Rep,113723,1,2,2,2,Yes,16,34,13,Yes
+24,IT Support,27411,2,4,1,2,Yes,13,38,14,No
+60,Customer Service Rep,72009,1,3,4,2,Yes,13,19,1,No
+27,Accountant,47371,1,1,3,3,Yes,17,1,3,Yes
+29,Sales Executive,72022,4,3,1,4,No,27,40,4,No
+48,Accountant,86229,3,4,4,4,Yes,7,18,0,No
+30,Developer,114071,2,2,3,1,Yes,8,36,7,Yes
+58,Accountant,111774,4,2,4,3,No,13,17,7,No
+54,HR Specialist,41715,1,3,3,4,Yes,23,15,5,No
+63,Accountant,42605,1,2,1,3,No,27,3,11,Yes
+45,Customer Service Rep,114853,2,4,4,1,Yes,16,11,4,No
+36,Team Leader,46174,3,3,2,1,Yes,29,28,7,Yes
+53,Team Leader,91373,2,2,4,1,Yes,4,6,2,Yes
+53,Operations Associate,84252,4,1,3,2,Yes,8,13,2,Yes
+45,Sales Executive,85017,2,1,1,3,Yes,16,11,1,Yes
+62,Sales Executive,78037,1,4,3,1,Yes,21,34,4,No
+33,HR Specialist,104818,4,2,4,3,No,10,4,2,No
+60,Customer Service Rep,21548,1,4,4,2,Yes,25,16,15,No
+23,Operations Associate,131981,3,3,2,2,No,12,31,2,No
+24,Developer,39022,1,1,1,1,No,12,9,14,Yes
+58,Sales Executive,121297,1,3,1,1,Yes,26,16,5,No
+38,Team Leader,75428,2,2,4,4,No,5,4,15,Yes
+23,Accountant,74353,1,4,1,3,Yes,16,8,7,No
+23,Accountant,128132,4,4,2,1,No,1,32,15,No
+49,Operations Associate,31052,4,4,3,4,Yes,28,35,1,No
+44,Customer Service Rep,115689,3,3,1,3,No,9,35,3,No
+58,Customer Service Rep,146743,4,1,4,1,No,12,17,15,No
+53,IT Support,15163,2,3,3,4,Yes,5,8,10,No
+54,Analyst,56424,3,3,3,4,No,22,28,6,No
+22,Sales Executive,37420,4,2,2,3,Yes,20,13,15,Yes
+40,Customer Service Rep,135575,2,2,4,4,Yes,22,24,0,Yes
+23,Team Leader,44300,4,2,1,3,Yes,28,14,0,Yes
+47,Operations Associate,104881,4,1,4,3,Yes,24,5,11,Yes
+53,Developer,25749,1,1,3,3,Yes,3,28,12,Yes
+27,IT Support,119131,4,2,4,2,No,5,14,9,No
+53,Manager,143563,4,2,1,4,No,2,28,6,No
+25,HR Specialist,52487,2,1,1,3,No,14,3,13,Yes
+32,Developer,36223,2,4,2,1,Yes,2,17,6,No
+38,Manager,87930,1,1,1,2,No,13,38,0,No
+59,Accountant,43380,4,1,1,2,No,7,15,0,No
+45,HR Specialist,41035,1,1,4,4,No,10,10,3,No
+26,Sales Executive,45620,4,2,4,3,No,13,13,4,No
+55,Team Leader,132360,3,4,3,4,No,16,2,4,No
+27,HR Specialist,68352,3,1,2,2,Yes,26,37,3,Yes
+43,Analyst,18191,1,2,4,3,Yes,14,17,7,Yes
+32,Manager,105536,1,3,1,1,No,11,19,6,No
+37,Sales Executive,119576,1,3,3,3,Yes,10,24,8,No
+54,Analyst,18631,2,1,4,2,Yes,6,37,6,Yes
+30,Accountant,57080,2,3,2,1,No,4,12,14,No
+27,Analyst,105353,2,4,2,3,No,21,3,9,No
+37,IT Support,43671,1,3,3,1,Yes,1,13,0,No
+50,IT Support,137811,4,3,3,1,No,7,32,12,No
+24,Operations Associate,142734,3,4,3,2,Yes,24,27,13,No
+41,Developer,66399,1,1,3,1,Yes,9,36,6,Yes
+57,Developer,22099,2,1,3,4,No,8,7,0,Yes
+40,Sales Executive,71492,2,4,1,2,Yes,5,33,6,No
+47,Accountant,111722,1,4,1,4,Yes,19,4,9,No
+24,Customer Service Rep,45111,1,4,4,1,Yes,10,4,7,No
+40,IT Support,78936,2,3,2,4,No,11,30,10,No
+41,Sales Executive,75920,4,4,1,3,No,25,8,8,No
+53,Customer Service Rep,78530,2,2,1,1,No,15,31,11,Yes
+28,Developer,22788,2,3,1,3,No,6,32,2,No
+62,Operations Associate,43082,1,1,4,4,Yes,15,2,14,Yes
+54,Analyst,138287,4,1,3,3,No,5,29,3,No
+61,IT Support,104570,2,1,4,1,No,29,11,3,No
+60,Sales Executive,116015,2,3,2,3,No,19,28,11,No
+39,HR Specialist,98588,3,2,2,4,No,22,2,8,No
+61,Customer Service Rep,103340,1,4,2,4,Yes,19,25,12,No
+22,Analyst,109439,3,4,2,4,Yes,10,29,6,No
+32,IT Support,130053,3,1,1,1,Yes,12,8,2,Yes
+49,Developer,63355,2,1,1,4,No,22,25,9,No
+46,Accountant,140426,1,3,4,1,No,4,1,4,No
+44,Customer Service Rep,79027,4,2,3,3,Yes,18,2,6,Yes
+52,Developer,107601,2,4,2,4,No,16,3,7,No
+51,IT Support,44956,4,3,4,3,No,8,24,15,No
+63,Customer Service Rep,119797,4,4,1,2,Yes,4,12,0,No
+56,Analyst,139917,1,1,1,3,Yes,25,38,11,Yes
+28,IT Support,141303,3,4,3,2,No,23,34,1,No
+37,Manager,57533,1,2,3,3,No,12,22,6,Yes
+47,Sales Executive,93815,4,2,3,1,No,2,8,10,No
+23,Analyst,54279,2,1,4,3,Yes,4,1,14,Yes
+22,Customer Service Rep,124787,4,2,1,1,Yes,5,40,12,Yes
+33,Accountant,76063,2,2,1,1,Yes,3,30,15,Yes
+26,Developer,142896,2,3,3,4,Yes,9,1,13,No
+58,HR Specialist,112661,1,4,2,1,No,29,31,12,No
+53,Developer,138257,4,1,3,2,Yes,21,17,14,Yes
+30,Customer Service Rep,101205,3,1,4,4,Yes,18,12,1,Yes
+62,Developer,21910,4,1,3,4,No,11,4,6,Yes
+56,Sales Executive,61857,4,1,3,3,No,3,9,14,Yes
+40,IT Support,49964,3,1,4,1,No,25,24,8,No
+37,HR Specialist,32153,1,2,3,1,Yes,23,33,10,Yes
+24,Team Leader,74765,4,3,1,2,No,2,36,1,No
+41,Customer Service Rep,123212,4,1,2,3,No,9,29,6,No
+45,Operations Associate,54071,2,3,3,3,Yes,14,6,3,No
+54,Team Leader,127990,4,3,4,4,Yes,4,5,10,No
+45,Developer,84519,3,2,2,4,No,29,2,12,No
+32,Customer Service Rep,24503,2,1,4,4,Yes,9,12,1,Yes
+29,Manager,110457,1,2,2,2,No,13,2,12,Yes
+57,Operations Associate,60838,2,1,2,2,No,18,25,15,No
+59,HR Specialist,140200,3,2,3,4,Yes,15,23,6,Yes
+61,Accountant,104489,3,3,1,3,No,28,5,12,No
+41,Manager,41806,2,1,3,2,Yes,10,11,4,Yes
+56,Team Leader,85119,1,4,4,3,Yes,16,35,0,No
+46,IT Support,53714,2,3,4,3,Yes,12,1,4,No
+56,Sales Executive,70419,1,4,2,1,No,20,10,11,No
+46,Accountant,120432,2,3,2,4,Yes,5,38,11,No
+50,Manager,107949,3,2,1,1,Yes,2,33,2,Yes
+39,IT Support,148533,4,1,3,4,No,10,25,6,No
+39,IT Support,91971,4,3,4,4,No,1,17,5,No
+23,Customer Service Rep,108471,1,2,2,3,No,7,20,7,Yes
+56,Manager,79946,1,1,1,4,No,26,35,12,No
+37,HR Specialist,113989,1,1,4,3,Yes,17,39,4,Yes
+62,Developer,99080,3,3,2,3,Yes,16,21,1,No
+57,Operations Associate,92794,2,1,4,4,Yes,27,29,8,Yes
+54,Operations Associate,45841,3,3,1,3,No,27,29,13,No
+25,Team Leader,139447,4,1,1,3,No,24,7,10,No
+54,Team Leader,135029,1,4,4,3,Yes,3,33,7,No
+35,Operations Associate,91272,2,2,3,2,No,14,8,5,Yes
+42,HR Specialist,52643,4,4,4,3,No,10,19,12,No
+41,Sales Executive,58950,4,3,2,2,Yes,22,39,9,No
+29,Analyst,115500,4,4,3,2,Yes,7,24,6,No
+28,Developer,140588,3,3,2,3,No,26,18,8,No
+24,Sales Executive,30997,1,1,4,3,No,17,4,6,Yes
+38,Customer Service Rep,94751,4,1,3,2,No,6,10,2,No
+54,Analyst,113605,1,3,2,2,Yes,23,14,5,No
+33,Analyst,70533,3,4,4,3,Yes,22,7,10,No
+43,Manager,97566,4,1,4,3,Yes,4,18,12,Yes
+43,HR Specialist,123255,3,2,3,4,Yes,17,22,10,Yes
+51,HR Specialist,73005,3,1,4,2,Yes,27,26,6,Yes
+59,Analyst,58541,1,2,1,2,No,9,39,1,Yes
+59,Manager,38387,4,4,2,4,No,4,31,2,No
+29,Developer,108980,3,2,2,2,No,7,25,3,No
+48,Analyst,100457,4,2,4,1,Yes,23,26,9,Yes
+48,Accountant,79028,1,2,4,2,Yes,2,18,5,Yes
+55,Team Leader,134246,3,2,1,4,Yes,17,28,0,Yes
+42,Team Leader,70731,1,1,3,1,No,24,38,8,No
+51,Sales Executive,59638,4,2,4,3,Yes,8,40,4,Yes
+54,Customer Service Rep,35567,4,1,4,4,Yes,23,32,12,Yes
+49,Team Leader,72804,1,2,4,4,No,15,18,11,Yes
+54,IT Support,123821,2,3,4,3,Yes,15,36,13,No
+26,Sales Executive,18754,3,4,2,4,No,8,18,6,No
+40,Team Leader,42044,4,2,4,2,Yes,16,32,8,Yes
+25,Customer Service Rep,82260,4,3,2,3,Yes,19,15,8,No
+56,HR Specialist,81912,3,2,4,4,No,11,22,0,No
+38,HR Specialist,23706,1,2,3,3,No,2,6,14,Yes
+49,Developer,23894,1,2,1,3,No,23,25,0,Yes
+51,Analyst,98986,1,3,3,3,No,24,31,2,No
+50,Accountant,96942,2,4,4,1,No,17,11,5,No
+27,HR Specialist,44725,2,3,4,4,No,28,7,1,No
+56,Manager,119555,4,4,4,1,Yes,26,4,9,No
+62,Team Leader,24496,1,2,3,4,Yes,16,27,11,Yes
+58,Manager,71447,3,1,4,2,No,25,4,10,No
+45,Customer Service Rep,116604,4,2,3,2,Yes,15,25,0,Yes
+50,HR Specialist,103199,3,4,2,2,No,13,4,0,No
+52,Accountant,56321,4,3,1,4,Yes,15,21,12,No
+56,Customer Service Rep,70147,2,2,1,3,No,27,14,4,Yes
+54,IT Support,106396,4,3,3,3,Yes,4,12,3,No
+42,IT Support,53787,2,3,2,1,Yes,16,27,0,No
+53,Manager,36727,4,3,3,1,Yes,12,32,3,No
+44,Analyst,110081,1,2,2,2,Yes,4,22,2,Yes
+54,Sales Executive,137721,3,3,4,1,Yes,3,32,1,No
+24,Analyst,83056,1,3,2,4,No,22,17,8,No
+39,Developer,149153,4,2,2,4,No,17,29,13,No
+46,Analyst,95102,4,3,2,1,No,22,25,14,No
+63,Developer,91865,4,2,1,1,Yes,18,15,10,Yes
+52,Developer,82695,2,4,2,1,No,25,12,0,No
+24,Accountant,132235,3,4,4,1,Yes,18,38,6,No
+61,HR Specialist,123777,3,4,4,2,Yes,23,32,13,No
+45,Accountant,34033,4,3,4,2,Yes,28,25,12,Yes
+53,Developer,41832,4,1,2,1,No,17,0,3,Yes
+43,Customer Service Rep,130725,2,1,3,4,Yes,12,37,4,Yes
+44,IT Support,34873,1,3,3,2,No,23,1,9,No
+23,Developer,55372,1,1,4,4,No,21,5,4,No
+48,Accountant,104464,3,2,1,3,Yes,24,37,0,Yes
+63,Customer Service Rep,132322,2,1,3,4,Yes,4,23,5,Yes
+23,Accountant,115082,4,3,2,1,No,12,17,12,No
+47,Analyst,20110,3,3,3,3,No,26,26,8,No
+38,Team Leader,27087,2,2,4,2,No,23,40,1,Yes
+61,Manager,97617,1,4,1,2,No,22,7,6,No
+54,Sales Executive,115483,2,3,3,3,No,21,27,5,No
+30,Accountant,24596,1,2,3,4,No,20,9,4,Yes
+64,Sales Executive,122539,2,1,4,2,Yes,15,16,3,Yes
+60,Operations Associate,33313,3,1,1,1,No,23,28,3,Yes
+50,Accountant,128175,1,2,1,3,No,28,5,5,Yes
+63,Team Leader,129914,3,2,4,1,No,16,13,3,No
+47,Sales Executive,38705,3,3,2,3,No,5,21,4,No
+56,Developer,88445,1,1,3,2,Yes,21,5,12,Yes
+46,Accountant,118892,1,2,2,4,Yes,15,25,5,Yes
+45,HR Specialist,17023,4,1,3,3,No,17,38,4,Yes
+34,Manager,134654,4,2,3,3,No,18,11,6,No
+28,Team Leader,95073,4,1,2,1,No,5,34,8,No
+57,Sales Executive,107197,3,4,4,2,Yes,13,13,9,No
+41,Team Leader,79429,3,3,4,1,Yes,19,21,6,No
+22,Customer Service Rep,119195,4,1,3,2,Yes,13,22,6,Yes
+29,Manager,48848,3,4,4,1,Yes,18,6,3,No
+37,Developer,42766,3,1,3,3,Yes,14,39,0,Yes
+35,Accountant,83099,1,1,4,1,Yes,4,24,13,Yes
+33,Accountant,84122,1,4,3,4,No,4,12,7,No
+44,Accountant,63868,3,1,4,2,Yes,20,20,3,Yes
+36,Manager,134119,4,1,1,2,Yes,20,40,0,Yes
+49,HR Specialist,110286,2,3,2,3,No,19,9,4,No
+55,Operations Associate,21643,4,4,1,2,Yes,13,8,13,No
+23,IT Support,51727,2,4,2,4,No,12,14,15,No
+53,Analyst,124079,4,2,2,1,Yes,7,1,13,Yes
+44,Sales Executive,80697,1,1,3,3,No,25,24,15,No
+43,HR Specialist,31029,3,3,2,4,No,12,12,7,No
+46,Developer,124458,3,1,1,2,No,21,33,3,No
+43,Sales Executive,125384,1,1,1,2,No,4,33,12,No
+43,Accountant,83926,2,2,4,4,No,27,34,11,Yes
+63,Team Leader,70506,2,1,1,1,Yes,2,37,7,Yes
+27,Developer,93229,2,3,4,1,Yes,2,2,7,No
+36,Sales Executive,57092,1,3,2,3,No,5,5,2,Yes
+64,Accountant,77539,2,2,1,2,No,23,18,8,Yes
+58,Sales Executive,28428,1,1,2,4,No,10,2,2,Yes
+54,Team Leader,72775,4,3,1,1,Yes,10,17,0,No
+29,Accountant,20469,4,1,1,3,No,9,38,1,Yes
+26,Operations Associate,43854,1,1,4,2,No,13,8,14,Yes
+60,HR Specialist,91256,3,1,2,2,No,7,11,5,No
+25,Customer Service Rep,114134,4,2,1,3,No,5,4,11,No
+27,Analyst,147723,2,1,3,3,Yes,26,2,9,Yes
+53,Manager,99730,1,3,2,1,No,10,10,1,No
+51,Analyst,42386,2,1,2,4,No,10,29,5,No
+56,Developer,48787,2,3,2,2,Yes,6,3,13,No
+61,Analyst,36621,3,1,4,4,No,27,4,0,Yes
+37,Accountant,92984,2,3,3,2,No,28,0,10,No
+34,Operations Associate,49051,3,3,2,2,Yes,19,26,12,No
+63,Customer Service Rep,64811,4,1,1,4,Yes,21,27,0,Yes
+51,HR Specialist,45447,1,1,1,3,Yes,8,28,4,Yes
+40,HR Specialist,143046,2,3,4,1,No,1,17,9,No
+38,Team Leader,99045,1,4,1,2,No,28,11,12,No
+40,Manager,131859,2,2,2,3,Yes,17,12,10,Yes
+49,Sales Executive,18471,1,4,1,2,Yes,7,40,8,No
+47,Operations Associate,135312,2,4,2,1,Yes,14,1,15,No
+58,Sales Executive,61850,2,1,1,2,No,21,36,13,No
+47,Customer Service Rep,69220,2,2,3,1,No,21,15,7,Yes
+44,Analyst,108808,2,4,4,1,Yes,17,23,2,No
+30,HR Specialist,68072,2,1,4,2,No,9,34,14,No
+33,Customer Service Rep,98820,2,4,3,2,Yes,17,21,2,No
+22,Analyst,38284,2,4,3,1,No,5,35,14,No
+22,HR Specialist,98369,2,1,4,3,No,26,10,0,No
+55,Analyst,40122,2,1,3,4,No,25,28,13,No
+53,Manager,145349,1,1,2,1,No,20,34,2,No
+46,Operations Associate,85553,3,2,1,2,Yes,29,14,15,Yes
+61,Developer,109788,2,4,4,2,No,8,30,14,No
+22,Customer Service Rep,77812,3,1,3,3,No,6,40,13,No
+37,Customer Service Rep,22999,2,3,2,4,Yes,11,15,11,No
+60,IT Support,37436,2,4,4,1,No,19,9,11,No
+26,Accountant,57963,1,3,3,1,Yes,4,31,11,No
+43,Manager,148168,4,2,4,4,Yes,18,1,12,Yes
+50,Manager,123899,4,1,3,1,No,1,23,10,No
+24,Sales Executive,41201,1,3,4,4,No,13,22,0,No
+33,Analyst,20105,3,2,2,2,Yes,14,1,7,Yes
+47,Accountant,132666,4,1,2,4,Yes,24,37,0,Yes
+37,Operations Associate,109848,1,3,1,1,Yes,1,30,4,No
+58,Operations Associate,17839,1,3,4,4,No,29,39,8,No
+43,Manager,83920,4,2,1,3,Yes,11,25,6,Yes
+50,Operations Associate,58619,3,1,4,2,Yes,17,28,3,Yes
+35,IT Support,57821,1,1,3,2,Yes,4,2,15,Yes
+49,Customer Service Rep,140736,2,3,3,4,No,26,13,10,No
+26,Team Leader,32069,3,3,1,1,Yes,12,24,8,No
+51,Developer,22531,3,3,4,3,No,10,0,8,No
+26,Sales Executive,82155,4,1,1,2,No,6,2,1,Yes
+33,Analyst,77424,4,2,2,2,Yes,25,25,9,Yes
+37,Developer,60603,2,2,1,1,No,1,17,9,Yes
+47,Analyst,147503,1,1,1,1,Yes,7,8,10,Yes
+47,HR Specialist,107573,4,4,3,3,No,26,37,11,No
+42,Developer,118302,4,2,1,4,No,27,22,5,No
+60,Team Leader,146234,3,3,4,1,Yes,21,20,3,No
+57,Manager,34675,4,4,3,4,Yes,28,0,7,No
+54,IT Support,88997,4,4,1,3,Yes,16,20,11,No
+51,Customer Service Rep,22896,4,2,2,4,No,24,26,10,Yes
+58,Customer Service Rep,64733,4,4,1,2,No,14,5,6,No
+44,IT Support,56800,3,4,1,4,Yes,23,35,6,No
+31,Accountant,111044,2,2,1,3,Yes,20,27,10,Yes
+26,HR Specialist,20347,2,2,3,3,No,20,16,9,Yes
+57,Analyst,148715,1,4,4,3,No,6,39,8,No
+55,Team Leader,55785,4,3,2,4,No,22,2,12,No
+52,Operations Associate,33681,3,1,1,2,Yes,25,11,4,Yes
+31,Developer,118864,1,4,4,1,No,28,38,5,No
+40,HR Specialist,62299,1,4,4,2,Yes,5,11,0,No
+53,Developer,32073,2,3,3,4,No,24,1,5,No
+22,Team Leader,117304,3,4,2,4,No,21,21,1,No
+26,Sales Executive,45682,3,4,3,1,Yes,18,22,5,No
+25,Sales Executive,139302,3,1,4,4,Yes,15,29,8,Yes
+37,HR Specialist,130359,2,1,4,3,Yes,6,4,7,Yes
+45,Manager,81707,2,1,4,3,No,25,8,8,Yes
+37,Team Leader,80428,2,2,3,3,No,29,20,12,Yes
+23,Team Leader,65601,2,2,2,3,No,19,10,14,Yes
+49,IT Support,148611,2,1,1,3,Yes,1,4,9,Yes
+53,Manager,126487,4,1,3,4,No,1,34,7,No
+48,Analyst,43228,4,2,4,1,Yes,13,26,2,Yes
+41,Analyst,137788,3,3,3,1,Yes,3,1,7,No
+45,Operations Associate,112239,1,4,4,3,Yes,10,23,15,No
+33,Customer Service Rep,41928,3,4,1,4,No,21,30,5,No
+56,Sales Executive,33322,1,1,1,2,No,3,32,12,Yes
+54,Analyst,102896,2,3,2,2,Yes,9,38,5,No
+54,Manager,77292,1,2,4,4,No,8,29,5,Yes
+64,Team Leader,44055,3,1,2,3,Yes,3,36,2,Yes
+58,Analyst,57891,3,3,2,1,Yes,25,27,9,No
+33,Team Leader,96912,1,3,1,4,No,13,30,0,No
+24,Analyst,105536,4,3,3,2,Yes,6,10,11,No
+22,Sales Executive,21304,2,2,3,2,Yes,13,22,13,Yes
+54,Developer,22345,2,2,2,2,No,23,1,3,Yes
+61,Analyst,106006,3,4,1,3,Yes,20,39,9,No
+31,Manager,144350,4,4,4,2,Yes,20,40,11,No
+64,Analyst,34446,1,3,3,4,Yes,12,26,5,No
+50,Customer Service Rep,17336,2,3,2,4,Yes,13,34,10,No
+34,Sales Executive,77032,4,2,3,2,Yes,2,1,11,Yes
+33,Manager,112852,2,4,3,4,Yes,21,38,9,No
+52,IT Support,33474,4,3,4,2,Yes,24,36,1,No
+23,Manager,70718,4,4,1,2,No,23,20,6,No
+56,Customer Service Rep,59629,3,4,4,1,No,16,4,6,No
+44,Developer,60232,2,3,1,3,Yes,23,20,10,No
+38,Sales Executive,101544,1,2,3,3,Yes,6,28,3,Yes
+47,IT Support,65669,3,3,2,1,No,19,19,3,No
+29,Customer Service Rep,84184,3,3,4,1,No,21,37,14,No
+50,Customer Service Rep,28140,1,4,1,3,No,13,19,0,No
+47,HR Specialist,141468,3,3,3,2,No,17,24,12,No
+31,Sales Executive,98457,4,2,1,2,No,23,1,1,No
+47,Manager,29357,4,3,1,3,Yes,9,31,8,No
+55,Team Leader,126672,2,2,1,2,No,17,25,9,Yes
+62,Developer,83673,2,2,3,1,No,29,5,7,Yes
+28,Team Leader,136673,1,4,2,2,No,2,40,7,No
+25,Manager,80633,2,1,2,2,Yes,19,2,8,Yes
+32,Manager,111111,4,1,2,4,Yes,19,32,15,Yes
+50,Sales Executive,93258,1,4,1,4,Yes,24,0,14,No
+57,Manager,84286,1,3,3,4,Yes,7,4,6,Yes
+46,HR Specialist,108269,2,4,1,2,Yes,22,12,12,No
+42,IT Support,89071,4,2,2,3,Yes,10,18,8,Yes
+57,Manager,45651,1,1,2,1,No,10,11,9,No
+31,Team Leader,85202,4,4,3,2,Yes,27,24,11,No
+58,Manager,63777,4,3,1,3,Yes,20,34,1,No
+30,HR Specialist,82263,4,4,4,2,No,9,11,5,No
+45,Analyst,115158,2,1,4,1,Yes,17,29,14,Yes
+56,Analyst,25800,3,4,2,2,No,27,4,2,No
+56,Customer Service Rep,52823,3,4,3,1,No,15,33,10,No
+57,Developer,78878,1,1,1,2,Yes,2,21,14,Yes
+39,Operations Associate,33708,4,2,1,1,No,4,38,5,Yes
+60,IT Support,78870,2,2,2,2,No,19,12,2,Yes
+53,Accountant,24283,4,1,2,1,No,17,2,7,Yes
+45,Customer Service Rep,93707,4,4,1,4,No,5,19,14,No
+44,Developer,20774,2,1,1,2,Yes,7,30,10,Yes
+53,Analyst,111468,3,2,2,2,No,18,4,14,No
+58,Team Leader,111334,4,3,1,3,Yes,21,23,12,No
+33,Accountant,33133,4,4,4,3,No,22,39,3,No
+34,Developer,15781,3,2,2,1,No,27,32,11,Yes
+44,Developer,129586,2,4,1,2,No,7,7,9,No
+46,Customer Service Rep,42624,1,1,2,1,Yes,17,23,5,Yes
+56,Accountant,21823,3,3,3,4,Yes,7,19,14,No
+62,Sales Executive,33489,1,1,2,3,Yes,4,15,8,Yes
+51,Operations Associate,44118,1,3,2,1,No,8,11,1,No
+38,Sales Executive,115417,3,4,3,1,No,13,12,1,No
+41,Accountant,96816,4,4,4,3,No,4,38,6,No
+46,Sales Executive,28565,1,1,1,2,No,6,24,14,Yes
+43,HR Specialist,106179,1,3,3,1,Yes,25,31,1,No
+34,Analyst,38648,2,3,2,3,No,5,23,1,No
+40,HR Specialist,56971,4,4,1,2,Yes,12,8,3,No
+57,Manager,33658,1,1,3,4,No,4,39,8,Yes
+33,Sales Executive,36253,2,3,1,3,Yes,24,22,7,No
+62,Manager,103664,4,4,1,1,Yes,29,12,1,No
+40,Team Leader,118850,3,2,3,4,No,9,31,7,No
+33,IT Support,148623,3,1,1,2,No,4,14,3,No
+30,Team Leader,86947,2,2,4,2,Yes,19,35,1,Yes
+28,Accountant,76001,3,1,3,3,No,24,4,10,No
+49,Developer,137775,1,4,4,3,No,14,21,9,No
+35,Analyst,48243,4,3,2,3,Yes,5,15,6,No
+52,Sales Executive,90939,1,3,1,2,Yes,18,40,5,No
+40,Customer Service Rep,72828,1,3,2,4,Yes,10,9,13,No
+37,IT Support,21710,3,1,2,2,Yes,25,23,9,Yes
+26,Operations Associate,52991,1,4,1,1,No,19,17,4,No
+56,Operations Associate,100445,3,2,3,2,Yes,12,17,10,Yes
+33,Operations Associate,95257,4,4,1,1,Yes,18,6,0,No
+46,Sales Executive,52711,4,2,2,4,Yes,17,3,1,Yes
+42,Operations Associate,21530,1,1,2,3,No,24,25,7,Yes
+57,HR Specialist,26116,2,1,3,3,Yes,11,4,0,Yes
+44,IT Support,80794,3,2,1,2,No,3,15,2,No
+37,HR Specialist,146354,3,2,2,3,Yes,23,34,1,Yes
+60,Developer,147970,1,2,4,4,Yes,17,25,4,Yes
+63,IT Support,19135,3,4,2,3,No,1,17,3,No
+60,HR Specialist,124472,3,2,2,2,Yes,15,28,12,Yes
+35,IT Support,140147,2,1,3,4,Yes,28,22,6,Yes
+52,Developer,104087,2,1,4,1,No,9,13,4,No
+26,Manager,48380,1,3,2,2,Yes,15,14,7,No
+56,Sales Executive,144951,2,2,2,1,Yes,28,32,3,Yes
+44,Sales Executive,32071,1,4,4,4,Yes,24,24,14,No
+50,Operations Associate,35074,4,4,1,2,Yes,28,20,11,No
+64,Team Leader,82843,1,4,1,2,No,29,16,5,No
+32,Operations Associate,54901,4,3,2,4,Yes,3,22,3,No
+39,Accountant,26205,1,1,2,3,No,22,16,1,Yes
+33,HR Specialist,139661,3,4,1,2,Yes,27,13,0,No
+30,IT Support,20906,2,1,3,2,No,19,28,13,Yes
+31,Team Leader,148663,4,3,4,1,Yes,13,19,13,No
+38,Developer,140576,1,2,4,3,No,12,29,0,Yes
+59,Accountant,77987,2,2,3,1,Yes,20,18,7,Yes
+28,Developer,95685,1,2,3,1,No,1,38,13,Yes
+34,Sales Executive,125454,2,4,3,3,No,21,12,3,No
+61,Sales Executive,120487,2,2,3,3,Yes,17,17,4,Yes
+63,Operations Associate,69400,1,4,3,4,No,13,22,10,No
+30,HR Specialist,46852,4,3,3,3,Yes,1,32,7,No
+48,Team Leader,67756,4,3,4,2,Yes,10,38,11,No
+23,Analyst,130357,3,4,3,3,Yes,15,39,14,No
+26,Accountant,134052,2,1,1,4,Yes,27,17,6,Yes
+50,Accountant,71481,3,2,3,4,Yes,27,8,12,Yes
+58,Operations Associate,16283,3,2,3,4,No,7,32,15,Yes
+59,Sales Executive,48691,1,2,4,3,Yes,28,31,7,Yes
+40,Operations Associate,147197,1,4,4,3,Yes,22,16,12,No
+29,IT Support,41170,1,3,3,1,Yes,18,18,7,No
+22,Team Leader,23438,2,2,4,1,Yes,16,26,5,Yes
+43,HR Specialist,35095,1,3,2,2,Yes,14,5,9,Yes
+38,Manager,24752,1,2,4,1,Yes,27,34,1,Yes
+28,Customer Service Rep,70426,2,2,4,2,No,28,36,15,Yes
+46,Customer Service Rep,41819,2,4,4,4,No,18,33,5,No
+25,Operations Associate,107051,4,1,4,1,Yes,27,19,13,Yes
+57,IT Support,47994,1,4,1,3,No,7,24,0,No
+27,Team Leader,112756,1,2,1,1,Yes,17,3,0,Yes
+52,Analyst,110665,1,2,1,2,Yes,29,9,10,Yes
+40,Customer Service Rep,146717,4,1,3,1,Yes,18,9,2,Yes
+60,Team Leader,96835,1,3,3,4,Yes,12,23,2,No
+48,HR Specialist,137232,4,3,2,3,Yes,8,20,10,No
+31,Developer,58732,3,2,1,2,No,22,10,12,No
+47,IT Support,61305,4,3,3,3,No,2,26,4,No
+40,Sales Executive,24346,3,2,4,3,No,7,15,0,Yes
+60,Team Leader,15587,1,1,4,2,No,4,25,9,Yes
+24,HR Specialist,27763,3,1,1,3,Yes,18,29,5,Yes
+34,Analyst,84615,4,2,2,3,No,28,15,6,No
+49,Manager,135987,2,1,2,1,Yes,6,6,9,Yes
+41,Sales Executive,106353,3,4,4,3,No,27,15,11,No
+49,Manager,110648,3,4,2,3,No,9,34,12,No
+29,Analyst,40556,1,1,1,3,No,27,15,10,No
+62,HR Specialist,74042,4,2,4,3,No,9,39,2,No
+60,Customer Service Rep,33099,3,2,3,2,Yes,14,11,3,Yes
+22,Manager,124089,3,1,3,4,No,8,34,9,No
+24,Sales Executive,48866,3,3,2,1,No,19,20,10,No
+34,Operations Associate,120400,3,4,4,3,Yes,3,35,9,No
+49,Accountant,99246,2,3,4,3,Yes,18,16,13,No
+46,Team Leader,91975,4,2,3,2,No,5,31,11,No
+54,Customer Service Rep,96557,1,2,4,4,Yes,14,40,14,Yes
+59,Manager,87516,1,3,4,3,Yes,28,5,9,Yes
+27,Developer,47602,2,1,4,2,Yes,4,23,13,Yes
+53,Team Leader,144295,4,3,2,1,No,7,26,15,No
+42,Operations Associate,102969,3,3,4,1,Yes,20,19,15,No
+37,Analyst,147161,2,4,1,3,No,25,24,9,No
+42,Accountant,15155,4,4,2,3,No,28,1,15,No
+32,HR Specialist,138950,3,3,4,4,No,12,8,9,No
+58,Operations Associate,82494,2,3,4,4,No,2,27,2,No
+57,Operations Associate,91229,4,2,1,3,Yes,11,37,0,Yes
+56,Analyst,119648,1,4,2,2,No,14,2,7,No
+40,IT Support,53547,1,4,3,4,Yes,22,19,12,No
+41,Analyst,43795,4,2,3,3,No,23,5,9,No
+39,IT Support,36447,1,1,2,4,Yes,16,38,9,Yes
+62,IT Support,102960,4,4,4,3,No,20,32,1,No
+35,Customer Service Rep,78278,3,4,4,1,Yes,29,0,0,No
+36,Customer Service Rep,70077,4,1,3,3,No,6,36,13,No
+52,Sales Executive,127782,3,4,3,1,No,23,5,7,No
+22,Manager,117932,2,4,3,4,Yes,4,33,6,No
+24,Manager,124869,4,1,1,3,No,15,14,6,No
+37,HR Specialist,63781,2,1,3,4,No,24,25,3,No
+44,Manager,68798,1,3,1,1,No,25,13,10,No
+32,Customer Service Rep,113696,3,2,2,3,Yes,1,6,8,Yes
+33,Sales Executive,65939,4,2,4,4,No,7,30,5,No
+31,Sales Executive,44516,2,1,3,1,No,25,23,1,No
+53,IT Support,65290,3,1,4,4,Yes,12,30,13,Yes
+37,Analyst,141688,3,4,4,2,Yes,10,28,0,No
+29,HR Specialist,101661,1,3,3,1,Yes,5,31,0,No
+59,IT Support,87954,1,3,3,1,Yes,12,16,8,No
+33,Analyst,37746,3,1,2,1,Yes,18,13,3,Yes
+45,Manager,82990,3,4,1,3,No,10,39,4,No
+49,IT Support,73810,4,4,1,3,No,6,35,2,No
+29,Team Leader,133362,3,2,4,3,No,28,23,3,No
+49,Manager,148669,4,2,3,2,Yes,12,26,11,Yes
+57,Analyst,17659,3,4,2,2,No,7,24,7,No
+47,HR Specialist,101516,1,2,2,1,Yes,18,31,12,Yes
+29,Analyst,89567,4,1,2,2,Yes,2,17,3,Yes
+49,IT Support,30037,2,4,2,4,No,10,17,8,No
+49,IT Support,141498,1,2,2,1,Yes,15,36,8,Yes
+58,Operations Associate,27109,4,3,1,1,Yes,12,25,15,No
+62,HR Specialist,37010,4,4,1,4,No,26,8,5,No
+57,Developer,23787,2,4,1,1,Yes,17,34,1,No
+48,Manager,76709,4,3,3,2,Yes,4,7,11,No
+38,Sales Executive,49518,3,1,4,3,No,7,19,9,No
+30,HR Specialist,68909,2,3,2,4,Yes,9,21,10,No
+54,Sales Executive,33351,1,4,3,2,Yes,19,18,6,No
+41,HR Specialist,30282,1,1,2,4,No,28,29,8,Yes
+34,HR Specialist,20075,3,2,1,4,No,27,27,5,Yes
+49,Analyst,43365,1,2,3,1,No,23,34,2,Yes
+50,HR Specialist,26002,4,2,1,1,No,7,10,15,Yes
+34,Operations Associate,28947,4,4,2,2,Yes,23,30,13,No
+56,Developer,109840,3,3,2,4,Yes,2,38,14,No
+27,IT Support,131219,1,1,4,1,No,6,35,6,No
+39,Accountant,93610,1,2,2,1,Yes,18,29,15,Yes
+26,Sales Executive,67142,3,1,1,4,Yes,6,22,4,Yes
+46,IT Support,71307,2,4,2,2,No,13,18,15,No
+23,Accountant,65085,1,2,4,2,No,26,11,0,Yes
+31,Developer,49228,2,4,4,4,Yes,19,14,2,No
+51,Developer,58472,1,3,1,2,No,2,30,4,No
+26,Sales Executive,64437,1,4,3,1,No,12,36,6,No
+54,Sales Executive,74711,1,4,2,4,No,15,36,2,No
+22,Developer,92175,1,3,4,1,Yes,14,14,5,No
+39,Accountant,79307,4,1,2,3,No,6,28,4,No
+53,HR Specialist,61733,2,3,2,3,Yes,18,25,12,No
+32,Manager,143202,2,3,3,2,Yes,5,1,0,No
+42,Team Leader,110028,1,4,4,3,Yes,18,19,15,No
+47,IT Support,107493,1,1,2,1,No,3,14,9,No
+46,Analyst,140149,2,2,4,3,No,3,3,5,Yes
+43,IT Support,23259,4,3,1,1,No,22,21,13,No
+48,Analyst,143775,3,1,1,2,No,22,37,7,No
+34,Accountant,29849,3,3,2,2,No,10,22,12,No
+54,Analyst,96768,2,3,4,1,Yes,19,25,12,No
+55,Sales Executive,121108,1,3,2,3,Yes,3,10,0,No
+62,Manager,104709,1,3,4,2,Yes,29,27,1,No
+56,Manager,69869,4,4,4,4,No,12,1,13,No
+22,Sales Executive,141888,3,1,3,2,Yes,29,7,14,Yes
+42,Operations Associate,78095,4,1,3,3,Yes,16,28,3,Yes
+27,Accountant,132886,3,1,3,4,No,17,10,11,No
+49,Operations Associate,85910,2,3,2,3,No,7,36,1,No
+38,Operations Associate,38567,3,4,3,1,Yes,13,17,10,No
+26,IT Support,50292,4,3,3,4,Yes,24,13,8,No
+52,Developer,89813,4,3,1,3,No,2,9,9,No
+26,IT Support,112136,4,1,4,4,No,4,34,7,No
+59,Developer,66631,2,3,4,3,No,10,8,7,No
+24,Team Leader,24885,3,2,3,4,No,7,34,3,Yes
+44,Analyst,81314,3,3,4,3,Yes,24,10,4,No
+58,Developer,80087,4,2,1,1,Yes,17,11,3,Yes
+58,Sales Executive,110998,3,3,1,4,No,20,2,12,No
+31,IT Support,64812,1,4,3,4,Yes,6,38,8,No
+31,Accountant,73643,1,4,1,4,Yes,19,13,12,No
+40,Analyst,59900,1,1,4,4,No,5,27,1,No
+38,Team Leader,31288,3,3,2,1,Yes,10,10,12,No
+42,Developer,87692,2,2,4,4,Yes,9,38,10,Yes
+35,Team Leader,100436,2,2,2,2,Yes,27,24,7,Yes
+30,Accountant,61403,2,3,3,1,No,13,20,1,No
+22,Operations Associate,106170,2,2,2,2,No,19,9,15,Yes
+34,Manager,24168,1,4,1,4,Yes,21,14,0,No
+25,Accountant,64879,1,2,4,3,No,24,18,9,Yes
+22,Customer Service Rep,74871,4,1,2,2,No,6,21,2,No
+61,Accountant,47174,3,4,4,4,No,4,20,8,No
+53,Team Leader,125155,3,4,3,2,Yes,24,31,11,No
+55,Sales Executive,86853,2,4,3,4,Yes,27,22,2,No
+49,IT Support,79046,1,3,1,4,No,3,12,8,No
+52,Sales Executive,64678,2,3,3,4,Yes,3,4,6,No
+29,Team Leader,41649,4,4,2,3,Yes,4,3,12,No
+60,IT Support,142795,3,3,3,2,Yes,25,27,9,No
+47,Customer Service Rep,103668,3,2,1,1,Yes,5,13,0,Yes
+55,Manager,104906,2,3,4,1,Yes,8,7,9,No
+24,Analyst,111019,4,3,4,1,No,16,8,4,No
+33,Team Leader,93002,3,4,3,1,Yes,22,34,8,No
+22,Developer,43803,4,1,2,4,Yes,3,36,11,Yes
+26,Team Leader,45795,4,1,1,2,Yes,24,20,14,Yes
+51,Team Leader,23770,2,1,2,2,No,12,17,14,Yes
+51,IT Support,26093,1,2,1,3,No,25,32,2,Yes
+38,HR Specialist,146265,2,3,3,2,No,8,7,8,No
+44,Accountant,115311,1,1,1,2,Yes,13,16,4,Yes
+36,HR Specialist,32569,4,4,1,2,No,4,30,8,No
+58,Customer Service Rep,26190,1,1,3,3,No,14,33,9,Yes
+42,Developer,77824,4,1,2,1,No,14,5,5,Yes
+35,Manager,57070,3,3,3,2,No,13,21,15,No
+23,Operations Associate,55197,3,3,1,3,Yes,27,13,8,Yes
+32,Customer Service Rep,17261,3,3,3,3,No,6,2,6,No
+60,Operations Associate,101795,2,2,1,4,No,17,11,6,Yes
+59,Operations Associate,43933,2,2,3,3,Yes,4,35,7,Yes
+55,Manager,55583,4,1,4,1,Yes,8,11,6,Yes
+59,Sales Executive,127082,3,3,4,2,No,17,1,11,No
+55,HR Specialist,100371,2,1,3,3,Yes,3,1,8,Yes
+39,Team Leader,126032,3,4,2,1,No,17,14,10,No
+51,Analyst,57604,2,4,1,3,Yes,9,22,8,No
+36,Operations Associate,110074,1,3,4,3,Yes,2,28,5,No
+48,Developer,88869,1,3,2,3,No,25,16,6,No
+55,Customer Service Rep,20410,3,4,1,3,Yes,13,31,1,No
+59,Sales Executive,98375,4,3,4,3,No,20,6,14,No
+54,Operations Associate,111055,2,2,4,1,Yes,2,29,8,Yes
+45,Sales Executive,101716,2,2,3,2,No,20,27,11,Yes
+36,Sales Executive,69245,1,3,1,2,Yes,28,13,12,Yes
+51,Operations Associate,58056,1,4,2,2,Yes,11,29,0,No
+63,IT Support,73557,4,1,2,2,Yes,27,16,0,Yes
+38,Accountant,32543,4,3,2,1,Yes,26,31,2,Yes
+26,Developer,111038,4,3,1,4,Yes,22,5,11,No
+50,Team Leader,18828,3,1,2,4,No,15,23,5,Yes
+25,Team Leader,131656,1,3,2,1,Yes,11,5,4,No
+31,Developer,32087,3,1,2,1,No,23,26,14,Yes
+38,IT Support,46337,1,4,3,3,No,3,17,1,No
+31,Team Leader,80333,1,2,3,3,No,3,23,8,Yes
+38,Sales Executive,85448,2,4,1,3,Yes,28,36,13,No
+41,Manager,19648,1,2,1,2,No,26,23,12,Yes
+45,Customer Service Rep,145576,1,1,2,3,Yes,12,37,9,Yes
+26,HR Specialist,48623,3,2,3,4,No,24,33,13,No
+55,Team Leader,50634,1,4,4,2,No,5,39,3,No
+27,Developer,129598,3,2,4,3,No,20,14,3,No
+23,Manager,64334,4,1,2,2,No,7,10,4,Yes
+34,Operations Associate,83648,1,2,2,4,No,7,21,14,Yes
+64,Accountant,37054,1,3,3,3,Yes,13,23,7,No
+64,Developer,85028,3,4,3,4,No,9,0,9,No
+32,Sales Executive,37207,4,3,3,4,No,25,17,3,No
+44,Accountant,96554,2,1,1,4,Yes,21,11,15,Yes
+37,Customer Service Rep,98276,4,2,1,3,Yes,13,27,4,Yes
+52,Customer Service Rep,67781,3,3,2,1,Yes,12,39,11,No
+32,IT Support,76035,4,3,1,3,No,13,6,3,Yes
+37,Analyst,23210,3,2,3,4,No,24,22,13,Yes
+29,IT Support,59363,3,2,3,3,No,10,20,15,No
+25,Manager,93279,2,4,1,4,No,1,33,5,No
+61,Accountant,149393,1,3,4,1,No,25,10,11,No
+25,Analyst,96348,3,3,2,2,No,8,21,15,No
+46,Operations Associate,128816,3,1,4,1,Yes,22,34,2,Yes
+24,Sales Executive,138053,2,4,2,1,Yes,16,28,7,No
+53,Accountant,81262,3,1,4,2,No,13,27,5,No
+24,IT Support,149832,1,3,1,3,No,3,17,9,No
+48,HR Specialist,82411,2,1,2,2,No,3,13,4,No
+50,Analyst,38377,1,3,2,3,No,24,17,12,No
+53,Analyst,53211,1,3,2,3,No,5,27,14,No
+40,Sales Executive,18744,2,1,3,4,Yes,26,23,1,Yes
+42,Team Leader,39995,3,1,3,4,Yes,11,7,9,Yes
+26,Customer Service Rep,49542,1,2,4,2,No,7,7,9,Yes
+39,Customer Service Rep,25651,1,2,1,1,Yes,21,3,6,Yes
+49,HR Specialist,114239,1,2,3,2,No,24,26,1,Yes
+63,Manager,93931,1,3,2,3,No,10,35,0,No
+43,Manager,117112,2,1,3,4,No,10,4,6,No
+42,Operations Associate,31715,2,4,1,2,Yes,20,32,4,No
+27,Accountant,76350,4,3,3,2,Yes,2,33,0,No
+22,Developer,86425,4,4,2,4,No,3,29,14,No
+26,Team Leader,101120,1,1,4,4,Yes,8,7,3,Yes
+62,IT Support,129889,3,3,2,4,Yes,11,38,11,No
+33,Developer,89637,1,4,1,3,No,13,25,12,No
+47,Developer,85194,3,4,4,4,Yes,7,36,3,No
+55,Analyst,91917,1,2,3,1,Yes,13,33,9,Yes
+35,HR Specialist,79200,4,2,3,2,No,2,6,6,Yes
+47,Customer Service Rep,120848,4,2,3,4,No,6,39,8,No
+48,Operations Associate,121022,3,3,4,4,Yes,9,27,1,No
+30,Manager,75058,1,1,2,3,No,20,38,11,No
+47,HR Specialist,77068,3,1,4,3,Yes,25,38,13,Yes
+43,Analyst,114932,4,2,4,2,No,2,27,15,No
+51,IT Support,37785,1,2,1,1,No,18,13,0,Yes
+64,Operations Associate,109475,1,2,4,2,No,16,37,1,Yes
+38,Analyst,17282,3,4,3,4,No,25,3,6,No
+47,Customer Service Rep,82534,2,2,2,1,Yes,12,17,12,Yes
+57,Customer Service Rep,89964,3,4,2,1,No,7,24,9,No
+22,Customer Service Rep,134006,4,1,2,1,No,7,6,5,No
+29,HR Specialist,65583,4,3,3,1,No,17,37,3,No
+56,HR Specialist,53392,4,3,3,2,Yes,13,27,0,No
+36,Manager,22461,4,3,3,3,Yes,11,4,12,Yes
+43,Manager,115123,4,3,3,3,No,6,2,0,No
+35,IT Support,25516,2,4,3,4,No,29,30,4,No
+47,Operations Associate,136251,1,4,4,3,No,23,19,15,No
+49,Sales Executive,77493,3,2,3,3,No,27,18,14,No
+44,Sales Executive,51027,3,4,3,3,No,14,10,0,No
+35,Analyst,108547,4,2,3,3,No,6,39,11,No
+45,Customer Service Rep,115127,3,2,3,4,Yes,6,2,14,Yes
+23,Operations Associate,94003,4,3,2,2,No,2,22,6,No
+47,Developer,54758,2,4,3,1,No,22,6,15,No
+35,HR Specialist,69312,2,4,4,3,No,20,22,12,No
+28,Accountant,83670,1,2,4,2,No,25,6,10,Yes
+24,Team Leader,97279,2,2,4,3,No,15,33,0,Yes
+44,IT Support,30434,2,1,1,3,No,28,18,0,Yes
+64,Customer Service Rep,90769,1,1,2,1,Yes,17,8,1,Yes
+39,Customer Service Rep,81677,3,2,3,1,Yes,29,17,12,Yes
+59,Customer Service Rep,98555,4,1,1,1,Yes,8,40,13,Yes
+56,HR Specialist,143379,4,1,3,3,Yes,5,24,10,Yes
+36,HR Specialist,116665,3,2,1,3,Yes,17,13,11,Yes
+46,Team Leader,83803,1,2,1,3,Yes,20,24,9,Yes
+58,Developer,106703,3,4,4,1,No,1,18,15,No
+49,Operations Associate,36312,2,2,4,4,No,22,38,2,Yes
+31,Customer Service Rep,132961,1,2,1,2,No,18,14,12,Yes
+60,Sales Executive,55379,1,3,4,4,No,15,15,10,No
+38,Manager,32297,1,4,1,3,No,5,26,15,No
+60,Sales Executive,17011,4,4,2,3,No,7,39,14,No
+43,Analyst,135234,3,4,4,4,Yes,18,9,0,No
+47,Sales Executive,59014,1,3,4,3,No,6,3,14,No
+46,Analyst,109333,1,2,4,2,Yes,22,18,8,Yes
+38,Accountant,26120,1,4,2,3,Yes,21,27,9,No
+34,Manager,37852,3,4,1,2,No,5,20,7,No
+41,Sales Executive,94239,4,1,3,4,No,19,13,4,No
+46,Accountant,147001,2,4,4,4,No,10,32,12,No
+25,IT Support,106575,4,2,1,3,No,15,9,10,No
+31,Operations Associate,110040,1,2,2,2,No,10,18,1,Yes
+24,Accountant,20744,4,1,3,3,No,27,29,4,Yes
+62,Operations Associate,57359,4,4,4,1,No,16,21,5,No
+39,Sales Executive,113746,2,4,2,1,Yes,12,2,13,No
+57,Developer,135906,3,4,2,1,No,18,36,14,No
+43,Accountant,22597,3,3,3,1,No,23,40,0,No
+55,Manager,62093,4,4,1,3,Yes,1,17,10,No
+29,Sales Executive,129650,4,2,4,1,No,16,10,3,No
+61,Customer Service Rep,135956,3,2,4,2,No,22,1,15,No
+40,HR Specialist,130598,3,3,1,4,Yes,6,11,8,No
+63,Accountant,148241,2,3,1,4,No,3,5,1,No
+62,Manager,23036,1,4,1,1,No,2,39,4,No
+58,IT Support,46778,4,1,3,1,No,28,28,0,No
+27,Customer Service Rep,33800,3,3,3,1,No,2,29,3,No
+47,IT Support,40372,4,3,4,3,No,13,1,3,No
+55,Sales Executive,76516,4,4,3,4,No,9,8,5,No
+27,HR Specialist,35538,3,4,2,1,Yes,16,1,9,No
+58,Accountant,78918,2,3,4,2,No,27,28,8,No
+54,Accountant,86155,4,1,3,1,No,5,32,2,No
+43,Developer,74500,2,3,1,4,Yes,23,9,8,No
+42,Developer,125659,3,4,2,1,Yes,28,33,5,No
+27,Sales Executive,42716,1,4,1,4,No,21,7,6,No
+27,Sales Executive,149308,1,3,4,1,Yes,7,36,11,No
+25,HR Specialist,17352,4,1,1,2,No,13,32,9,Yes
+51,Developer,148004,3,3,3,1,No,20,5,1,No
+32,Manager,91449,2,3,3,2,Yes,24,39,10,No
+51,Manager,23556,4,4,4,2,No,29,18,9,No
+52,HR Specialist,101836,3,1,1,1,No,27,31,13,No
+45,Manager,65098,3,2,4,2,Yes,26,26,5,Yes
+30,Analyst,127169,2,1,1,3,Yes,13,0,5,Yes
+24,Operations Associate,141060,4,3,2,1,Yes,27,32,1,No
+52,HR Specialist,145544,3,3,3,1,Yes,26,39,1,No
+61,HR Specialist,15340,3,3,4,2,No,7,31,13,No
+58,Team Leader,97302,3,1,2,2,Yes,10,4,1,Yes
+57,Customer Service Rep,15138,2,4,2,1,Yes,15,16,15,No
+45,Customer Service Rep,146430,4,3,4,3,Yes,21,7,9,No
+52,Analyst,134619,4,3,4,2,Yes,27,33,15,No
+27,Developer,100376,4,1,2,2,Yes,6,8,11,Yes
+23,Sales Executive,114931,4,2,1,4,No,5,22,0,No
+41,Sales Executive,96532,1,2,2,3,Yes,23,34,4,Yes
+49,IT Support,70778,1,4,4,3,No,28,6,7,No
+32,Analyst,52772,4,4,2,1,Yes,2,14,15,No
+25,HR Specialist,73478,2,3,1,3,Yes,21,19,1,No
+36,Analyst,41762,1,1,3,1,Yes,15,24,12,Yes
+27,Analyst,70568,3,3,3,4,Yes,26,2,14,Yes
+51,Analyst,100090,1,4,2,3,Yes,16,23,4,No
+59,Customer Service Rep,35219,3,1,1,2,Yes,19,33,11,Yes
+23,Analyst,72169,4,1,3,4,Yes,9,21,7,Yes
+36,Operations Associate,89965,1,4,2,1,Yes,29,10,9,No
+32,Sales Executive,99754,2,2,2,4,No,22,7,13,Yes
+29,IT Support,92988,1,2,1,1,Yes,29,38,4,Yes
+47,Operations Associate,147379,1,1,4,4,No,26,34,1,No
+26,IT Support,95388,1,3,2,1,Yes,19,37,2,No
+27,Team Leader,105768,4,2,4,3,No,7,7,14,No
+47,IT Support,50428,2,3,4,2,Yes,4,36,5,No
+25,Sales Executive,107021,1,2,3,1,Yes,3,26,10,Yes
+40,Sales Executive,133418,2,2,4,4,Yes,24,27,10,Yes
+41,Analyst,147212,4,3,1,1,No,29,39,4,No
+54,Accountant,41421,3,4,3,1,No,20,33,10,No
+41,Team Leader,16708,1,2,3,1,No,11,31,3,Yes
+33,HR Specialist,149702,2,2,3,4,No,1,14,3,Yes
+22,Manager,91021,2,3,2,2,Yes,6,16,4,No
+47,IT Support,59789,4,4,2,3,Yes,26,32,1,No
+35,Accountant,41086,1,2,4,2,Yes,11,15,8,Yes
+59,Analyst,31859,3,2,3,1,No,27,28,1,Yes
+58,Customer Service Rep,22684,2,4,3,4,Yes,1,8,9,No
+32,HR Specialist,106088,1,2,1,2,No,21,32,1,Yes
+57,Developer,147279,3,4,4,1,No,7,28,9,No
+34,Accountant,61099,2,4,1,3,No,6,12,13,No
+64,Customer Service Rep,81093,2,3,4,3,No,14,20,8,No
+24,Team Leader,63651,3,1,4,3,No,2,20,13,No
+54,Analyst,28893,3,4,2,1,Yes,27,4,2,No
+27,HR Specialist,81418,4,3,2,4,No,4,9,14,No
+31,HR Specialist,140074,1,1,1,2,No,11,5,9,No
+26,HR Specialist,118065,1,2,4,3,Yes,15,12,6,Yes
+44,Team Leader,145351,4,1,3,1,No,18,0,3,No
+31,IT Support,53635,2,4,2,1,No,27,19,12,No
+23,Developer,110071,3,4,3,2,Yes,1,7,12,No
+34,Team Leader,93518,3,4,1,3,Yes,3,9,5,No
+61,Manager,121233,3,4,2,1,Yes,3,8,13,No
+23,Developer,118651,2,4,2,2,No,28,40,3,No
+41,Sales Executive,87805,3,3,4,4,Yes,7,2,9,No
+22,Analyst,137813,3,4,1,4,Yes,1,10,14,No
+58,Team Leader,94063,4,3,4,4,Yes,25,11,15,No
+30,Customer Service Rep,17454,2,2,2,3,No,11,9,6,Yes
+38,Developer,35878,1,4,1,2,Yes,6,24,0,No
+30,Manager,83344,4,4,2,2,No,20,24,2,No
+32,Sales Executive,119946,4,1,1,1,No,3,10,12,No
+36,IT Support,51593,1,2,2,1,Yes,19,35,2,Yes
+45,Customer Service Rep,51304,4,4,3,1,No,2,38,0,No
+59,Developer,128613,2,4,3,2,No,18,25,5,No
+56,Analyst,33354,3,2,4,1,Yes,12,13,14,Yes
+51,Customer Service Rep,37190,2,3,3,2,No,29,38,12,No
+52,Sales Executive,21142,1,4,2,2,Yes,10,39,10,No
+26,Customer Service Rep,56862,1,1,2,4,No,5,0,15,Yes
+35,Operations Associate,140438,4,4,3,1,No,9,3,13,No
+32,Accountant,63456,2,1,4,4,Yes,2,29,8,Yes
+30,IT Support,115167,2,1,3,3,Yes,2,11,7,Yes
+55,Sales Executive,97035,1,4,1,3,No,28,34,10,No
+33,Customer Service Rep,23016,2,4,1,3,No,6,12,15,No
+56,Accountant,17384,1,1,1,2,Yes,29,30,6,Yes
+56,Accountant,117239,2,2,3,2,No,10,37,9,Yes
+22,Customer Service Rep,126431,2,2,3,2,No,18,22,7,Yes
+61,Analyst,95018,2,4,3,1,No,12,3,5,No
+43,Operations Associate,55510,1,3,1,4,No,4,15,8,No
+50,Team Leader,36826,4,2,4,2,Yes,22,6,2,Yes
+29,Operations Associate,83026,2,4,2,4,Yes,21,21,14,No
+32,Customer Service Rep,136668,1,2,3,4,Yes,17,28,9,Yes
+62,IT Support,39045,1,3,4,4,Yes,15,10,9,No
+58,Team Leader,105102,2,4,2,1,Yes,6,32,8,No
+35,Sales Executive,66919,2,3,2,1,Yes,16,28,3,No
+51,Operations Associate,114441,4,4,2,3,No,17,38,6,No
+56,Customer Service Rep,133325,1,3,4,3,Yes,3,11,14,No
+42,Operations Associate,34337,1,2,4,4,No,10,6,12,Yes
+58,Team Leader,92949,3,2,1,3,No,5,38,8,No
+26,Manager,15276,1,3,4,4,No,14,25,1,No
+40,Developer,66151,4,3,4,1,Yes,26,39,1,Yes
+35,Operations Associate,67887,3,3,4,1,No,29,8,15,Yes
+47,Sales Executive,96442,3,4,2,1,Yes,21,40,8,No
+25,Sales Executive,64847,3,2,3,2,No,13,33,11,No
+46,HR Specialist,73653,2,4,1,4,No,26,12,12,No
+63,Operations Associate,71622,2,2,3,1,Yes,6,35,2,Yes
+46,Developer,42810,1,1,3,4,No,12,24,8,No
+39,Analyst,92842,3,4,4,3,No,26,23,12,No
+61,Accountant,137225,4,2,1,3,No,8,16,14,No
+29,Developer,25503,2,2,3,1,No,5,1,4,Yes
+60,Accountant,99761,4,4,3,4,Yes,15,12,15,No
+61,Accountant,141439,4,4,1,1,No,27,30,5,No
+35,Manager,26590,2,2,4,3,No,16,28,1,Yes
+53,HR Specialist,81624,2,4,3,1,Yes,1,27,7,No
+59,Developer,135356,2,3,2,4,No,16,26,10,No
+54,Developer,57727,2,4,3,3,No,5,14,8,No
+44,Manager,93471,3,4,2,2,No,3,30,15,No
+36,Operations Associate,23068,3,4,4,3,No,20,39,1,No
+54,Operations Associate,131923,3,2,3,2,Yes,15,14,5,Yes
+46,Operations Associate,26390,3,3,1,1,No,13,32,15,No
+38,IT Support,121752,1,1,1,1,Yes,24,19,5,Yes
+54,Accountant,109754,3,1,3,4,No,16,11,7,No
+23,IT Support,90969,2,3,4,2,No,23,36,9,No
+35,HR Specialist,92064,4,3,4,1,No,11,8,11,No
+61,Manager,36281,3,3,1,2,Yes,21,22,4,No
+61,Developer,69189,1,2,3,1,No,2,7,8,Yes
+60,Accountant,63511,2,1,4,3,No,22,31,0,No
+27,IT Support,137115,4,3,1,1,Yes,27,13,8,No
+27,IT Support,23605,4,2,2,4,Yes,6,26,9,Yes
+24,Customer Service Rep,115318,3,1,3,3,Yes,26,24,6,Yes
+28,IT Support,147453,4,4,2,4,Yes,26,12,3,No
+29,Analyst,34810,3,2,2,3,No,27,20,2,Yes
+63,Developer,56869,3,1,4,2,No,6,30,13,No
+36,Analyst,47955,2,2,4,4,No,14,36,9,Yes
+50,Developer,76388,2,1,4,1,No,25,4,14,Yes
+54,Manager,25207,1,1,3,2,Yes,11,12,10,Yes
+51,Developer,37031,2,4,2,1,No,8,27,13,No
+60,Analyst,95807,2,2,3,3,No,8,24,5,Yes
+48,Developer,86312,3,3,4,3,No,1,34,11,No
+57,Manager,74766,2,4,2,1,No,21,38,12,No
+50,Manager,104833,3,4,3,1,Yes,7,6,0,No
+59,HR Specialist,126041,3,1,3,2,No,6,37,15,No
+54,Developer,131185,2,3,1,1,No,21,31,2,No
+58,Customer Service Rep,25350,1,2,3,4,No,8,2,1,Yes
+48,Operations Associate,115859,1,3,4,4,Yes,19,38,10,No
+54,Sales Executive,83487,4,3,3,1,Yes,22,36,12,No
+25,Manager,138853,4,3,2,4,No,21,21,8,No
+43,Team Leader,68117,2,3,3,1,No,24,7,2,No
+23,Operations Associate,116084,1,3,1,2,No,20,16,12,No
+31,Accountant,38782,3,1,2,4,Yes,8,26,1,Yes
